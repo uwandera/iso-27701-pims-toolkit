@@ -57,6 +57,7 @@
 | 11 | 11-ANNEX-B-CONTROLS/ | PII Processor controls reference guide (2025 edition) |
 | 12 | 12-WORKED-EXAMPLE/ | Fictional NFS PIMS implementation examples |
 | 13 | 13-SCRIPTS/ | Python GRC automation scripts |
+| 14 | 14-BR-ANNEXES/ | Brazilian extensions: ADPF 722/OSINT (BR-1), Racialized DPIA (BR-2), Digital Sovereignty/CPLI (BR-3), ANPD breach runbook |
 
 ## Clause-by-Clause File Index
 
@@ -183,6 +184,20 @@ Fictional implementation reference — completed templates for educational use o
 | pims_soa_tracker.py | SoA tracker — all 2025 controls with progress reporting, CSV export |
 | pims_gap_checker.py | Automated PIMS gap assessment checker with demo mode and priority ranking |
 | dpia_risk_scorer.py | DPIA risk scoring and threshold alert tool |
+
+### Brazilian Annexes — 14-BR-ANNEXES/
+
+Jurisdiction-specific extensions for Brazil (LGPD + ECA Digital + ADPF 722/STF + ILO 169):
+
+| File | Purpose |
+|------|---------|
+| README.md | Index, scope, lifecycle integration of the BR annexes |
+| BR-1-ADPF-722-OSINT-LIMITS.md | Constitutional limits on OSINT (ADPF 722/STF), prohibited purposes, BR-1.1 to BR-1.13 controls |
+| BR-2-RACIALIZED-DPIA.md | Racialized DPIA (DPIA Racializada) — racial / territorial / generational disparate-impact extension to A.7.2.5 |
+| BR-3-DIGITAL-SOVEREIGNTY-CPLI.md | Digital Sovereignty + Free, Prior and Informed Consent (CPLI) for povos e comunidades tradicionais (PCT) |
+| BR-INCIDENT-RESPONSE-ANPD.md | 7-phase breach response runbook aligned to LGPD Art. 48 + Res. ANPD 15/2024 + ECA Digital + ILO 169 |
+
+A reference implementation of these annexes is maintained at <https://github.com/uwandera/SGPI>.
 
 ---
 
